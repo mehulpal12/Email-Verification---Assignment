@@ -85,7 +85,7 @@ npm run build
 # Running the Demo
 
 ```bash
-npm run demo
+npm run dev
 ```
 
 Example output:
