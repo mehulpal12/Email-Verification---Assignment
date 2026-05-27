@@ -1,10 +1,6 @@
 import { verifyEmail } from './core/verifyEmail';
 
 async function runDemo() {
-  console.log('==================================================');
-  console.log('      Email Verification Module Live Demo        ');
-  console.log('==================================================\n');
-
   const emailsToVerify = [
     // 1. Valid syntax & domain (e.g. standard format)
     'john.doe@gmail.com',
